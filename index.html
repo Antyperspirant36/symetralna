@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>math calc</title>
+		<script src="https://unpkg.com/mathjs@15.2.0/lib/browser/math.js"></script>
+		<script src="https://cdn.plot.ly/plotly-1.35.2.min.js"></script>
+		<script src="index.js" type="module" defer></script>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<form id="form">
+			<label for="p1">Punkt A:</label>
+			<input type="text" id="p1" name="p1" placeholder="0, 0" />
+			<br />
+			<br />
+			<label for="p2">Punkt B:</label>
+			<input type="text" id="p2" name="p2" placeholder="0, 0" />
+			<br />
+			<input type="submit" value="Rysuj" />
+		</form>
+		<p id="result"></p>
+		<div id="plot"></div>
+	</body>
+</html>
